@@ -1,0 +1,13 @@
+name: first Workflow
+on: 
+  push:
+    branches:
+        - main
+
+jobs:
+  example-job:
+    runs-on: ubuntu-latest
+
+steps:
+  -name: print a welcome msg
+      run echo "welcome to mt github"
