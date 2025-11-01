@@ -12,3 +12,7 @@ jobs:
     steps:
       - name: print a welcome msg
         run: echo "welcome to my github"
+      - name: checkout repo
+        uses: actions/checkout@v5.0.0
+      - name: list repos
+        run: ls -la
